@@ -19,6 +19,6 @@ A 2D platformer developed in Unity and C# for my Computer Science dissertation.
 
 ## Screenshots
 
+https://github.com/swagman456789/Cavern-Chaos/tree/main/Screenshots
 
-
-All details can be found in '2D Platformer in Unity Sam Williams' (https://github.com/swagman456789/Cavern-Chaos/blob/main/Diss%20V3%20GitHub.pdf). This is my dissertation write up which details the entire development of this project.
+All details can be found in https://github.com/swagman456789/Cavern-Chaos/blob/main/Diss%20V3%20GitHub.pdf. This is my dissertation write up which details the entire development of this project.
